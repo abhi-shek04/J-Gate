@@ -103,30 +103,6 @@ const ALL_ADVISORS: AdvisorMember[] = [
     linkedin: "https://www.linkedin.com/in/uday-desai-4752b04/",
   },
   {
-    id: "sarikonda",
-    name: "Dr. Viinay Sarikonda",
-    jpName: "ヴィーナイ・サリコンダ博士",
-    title: {
-      EN: "CEO, Genesys Info X | Strategic Enterprise Advisor",
-      JP: "Genesys Info X 最高経営責任者（CEO）｜戦略企業顧問",
-    },
-    desc: {
-      EN: "Bilateral enterprise strategist driving digital transformation, strategic partnerships, and market entry for Japanese multinationals.",
-      JP: "日系グローバル企業のインド市場参入、デジタルトランスフォーメーション（DX）、および戦略的パートナーシップ構築を推進する日印ビジネスストラテジスト。",
-    },
-    image: "/advisory/sarikonda.png",
-    badge: {
-      EN: "GENESYS INFO X",
-      JP: "GENESYS INFO X 代表",
-    },
-    tags: [
-      { EN: "Digital Transformation", JP: "DX推進" },
-      { EN: "Strategic Partnerships", JP: "戦略的提携" },
-      { EN: "Market Entry", JP: "インド市場参入" },
-    ],
-    linkedin: "https://www.linkedin.com/in/dr-viinay-sarikonda-5b23261a/",
-  },
-  {
     id: "isogai",
     name: "Tomio Isogai",
     jpName: "磯貝 富雄",
@@ -424,7 +400,7 @@ export function TeamSection({ id, hideHero }: { id?: string; hideHero?: boolean 
               </h3>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               {strategicAdvisors.map((adv, i) => (
                 <Reveal key={adv.id} delay={i * 90}>
                   <article className="group relative flex h-full flex-col justify-between rounded-2xl border border-slate-200/90 dark:border-white/12 bg-white dark:bg-black p-5 text-center shadow-xs hover:shadow-lg hover:border-crimson/50 dark:hover:border-saffron/50 transition-all duration-300">

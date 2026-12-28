@@ -312,13 +312,6 @@ export default function HomePage() {
                 secondary={tx({ EN: "Japan Operator", JP: "日本側運営主体" })}
                 accent="slate"
               />
-              <GlassBadge
-                href="https://www.genesysinfox.com/"
-                imageSrc="/logos/genesys-info-x.png"
-                primary="Genesys Info X"
-                secondary={tx({ EN: "Infrastructure Partner", JP: "現地インフラ提携" })}
-                accent="slate"
-              />
             </div>
           </Reveal>
 

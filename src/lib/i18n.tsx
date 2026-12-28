@@ -28,7 +28,6 @@ export const translations: Dictionary = {
   "nav.team": { EN: "Team", JP: "チーム" },
   "nav.pricing": { EN: "Membership", JP: "メンバーシップ" },
   "nav.faq": { EN: "FAQ", JP: "FAQ" },
-  "nav.blogs": { EN: "Office", JP: "オフィス" },
   "nav.contact": { EN: "Contact", JP: "お問合せ" },
   "nav.brochure": { EN: "Brochure", JP: "資料請求" },
 

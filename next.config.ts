@@ -7,6 +7,12 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: true,
   },
   reactStrictMode: false,
+  async redirects() {
+    return [
+      // The office gallery page was removed; send old links to the home page.
+      { source: "/blogs", destination: "/", permanent: false },
+    ];
+  },
   async headers() {
     return [
       {

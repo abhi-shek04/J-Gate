@@ -24,7 +24,6 @@ import { ServicesSection } from "@/components/jgate/services-section";
 import { TeamSection } from "@/components/jgate/team-section";
 import { PricingSection } from "@/components/jgate/pricing-section";
 import { FAQSection } from "@/components/jgate/faq-section";
-import { BlogsSection } from "@/components/jgate/blogs-section";
 import { ContactSection } from "@/components/jgate/contact-section";
 
 /* ============================================================
@@ -516,13 +515,6 @@ export default function HomePage() {
               <Reveal delay={280}>
                 <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
                   <Link
-                    href="/blogs"
-                    className="btn-shine inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-crimson to-crimson-deep px-4 py-2.5 sm:px-6 sm:py-3.5 font-inter text-[12.5px] sm:text-[13.5px] font-semibold text-white shadow-lg shadow-crimson/25 hover:-translate-y-0.5 hover:shadow-crimson/40 transition-all w-full sm:w-auto text-center"
-                  >
-                    {tx({ EN: "View Office Gallery & Photos", JP: "オフィス施設写真を見る" })}
-                    <ArrowRight className="h-4 w-4" />
-                  </Link>
-                  <Link
                     href="/pricing"
                     className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 dark:border-white/20 bg-white dark:bg-[#09090b] px-4 py-2.5 sm:px-6 sm:py-3.5 font-inter text-[12.5px] sm:text-[13.5px] font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-white/10 hover:border-slate-400 dark:hover:border-white/30 transition-all shadow-sm w-full sm:w-auto text-center"
                   >
@@ -551,22 +543,17 @@ export default function HomePage() {
       <TeamSection id="team" hideHero />
 
       {/* ════════════════════════════════════════════════════════════
-          8. FACILITIES & OFFICE GALLERY — Photo Gallery Mosaic
-         ════════════════════════════════════════════════════════════ */}
-      <BlogsSection id="blogs" hideHero />
-
-      {/* ════════════════════════════════════════════════════════════
-          9. PRICING & MEMBERSHIP PLANS — Plan Cards & Guarantees
+          8. PRICING & MEMBERSHIP PLANS — Plan Cards & Guarantees
          ════════════════════════════════════════════════════════════ */}
       <PricingSection id="pricing" hideHero />
 
       {/* ════════════════════════════════════════════════════════════
-          10. CONTACT & JAPAN DESK CONSOLE
+          9. CONTACT & JAPAN DESK CONSOLE
          ════════════════════════════════════════════════════════════ */}
       <ContactSection id="contact" />
 
       {/* ════════════════════════════════════════════════════════════
-          11. FREQUENTLY ASKED QUESTIONS
+          10. FREQUENTLY ASKED QUESTIONS
          ════════════════════════════════════════════════════════════ */}
       <FAQSection id="faq" />
     </>

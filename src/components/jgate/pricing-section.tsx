@@ -72,12 +72,6 @@ const PLANS: Plan[] = [
     features: [
       {
         title: {
-          EN: "Use of coworking space (unlimited, up to 2 people)",
-          JP: "コワーキングスペース利用（無制限、最大2名）",
-        },
-      },
-      {
-        title: {
           EN: "Access to various infrastructure facilities",
           JP: "各種インフラ設備の利用",
         },
@@ -117,12 +111,6 @@ const PLANS: Plan[] = [
       JP: "インド進出をご検討中の日系企業様（大企業、中小企業、スタートアップ）。",
     },
     features: [
-      {
-        title: {
-          EN: "Use of coworking space (unlimited, up to 4 people)",
-          JP: "コワーキングスペース利用（無制限、最大4名）",
-        },
-      },
       {
         title: {
           EN: "Access to various infrastructure facilities",

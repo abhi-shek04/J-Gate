@@ -59,8 +59,8 @@ const FAQ_LIST: FAQItem[] = [
       JP: "運営主体はどこですか？",
     },
     a: {
-      EN: "J-Gate is managed through a hybrid Japanese-Indian partnership between Indobox (handling Japanese facilitation, marketing, and client care) and Genesys (providing physical infrastructure, local staffing, and facility operations).",
-      JP: "J-Gateは、日本企業統括・顧客サポート・マーケティングを担うIndoboxと、現地オフィスインフラ・施設運営・ローカルオペレーションを担うGenesys Info Xの持分共同事業として運営されています。",
+      EN: "J-Gate is operated by Indobox India Private Limited, which handles Japanese facilitation, marketing, and client care.",
+      JP: "J-Gateは、Indobox India Private Limitedが運営しています。日本企業向けの窓口対応、マーケティング、顧客サポートを担います。",
     },
   },
 
@@ -92,8 +92,8 @@ const FAQ_LIST: FAQItem[] = [
       JP: "請求・支払い方法について教えてください。",
     },
     a: {
-      EN: "All invoices are issued in Indian Rupees (INR). Payments can be made via bank transfer or credit card with full support for corporate accounting.",
-      JP: "お支払いはインドルピー（INR）基準で請求書を発行いたします。銀行振込および各種法人決済に対応しております。",
+      EN: "All invoices are issued in Indian Rupees (INR) or Japanese Yen (JPY). Payments can be made via bank transfer or credit card with full support for corporate accounting.",
+      JP: "請求書はインドルピー（INR）または日本円（JPY）で発行いたします。銀行振込および各種法人決済に対応しております。",
     },
   },
   {
@@ -120,11 +120,10 @@ const FAQ_LIST: FAQItem[] = [
       JP: "ワーキングハブ内で利用できる設備やインフラを教えてください。",
     },
     a: {
-      EN: "Members receive fixed desks, private cabinets, personal lockers, high-speed Wi-Fi, Xerox multifunction printers, dedicated meeting rooms, and 24/7 keycard access with full security management.",
-      JP: "固定デスク、施錠付き個人キャビネット・ロッカー、高速Wi-Fi、Xerox複合機、専用会議室、24時間アクセス可能なICカード・生体認証セキュリティシステムをご利用いただけます。",
+      EN: "Members receive fixed desks, private cabinets, personal lockers, high-speed Wi-Fi, Xerox multifunction printers, and dedicated meeting rooms.",
+      JP: "固定デスク、施錠付き個人キャビネット・ロッカー、高速Wi-Fi、Xerox複合機、専用会議室をご利用いただけます。",
     },
     highlights: [
-      { EN: "24/7 keycard & biometric security access", JP: "24時間対応生体認証ICカードセキュリティ" },
       { EN: "High-speed Wi-Fi & Xerox multifunction printers", JP: "高速Wi-Fi＆Xerox高性能複合機" },
       { EN: "Personal lockable cabinets & dedicated meeting rooms", JP: "施錠付きキャビネット・専用会議室完備" },
     ],

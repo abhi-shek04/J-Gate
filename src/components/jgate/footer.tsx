@@ -104,26 +104,23 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Col 3 (4 cols) — Bilateral Initiative & Management Pod */}
+          {/* Col 3 (4 cols) — Management Pod */}
           <div className="lg:col-span-4 space-y-3 pb-6 border-b border-slate-200/70 dark:border-white/10 sm:border-b-0 sm:pb-0">
             <h3 className="font-inter text-[11px] sm:text-[11.5px] font-bold uppercase tracking-wider text-ink dark:text-white">
               {tx({ EN: "COMPANY & OPERATIONS", JP: "運営・体制" })}
             </h3>
 
-            {/* Framed Bilateral Alliance Institutional Pod */}
+            {/* Framed Operator Pod */}
             <div className="rounded-xl border border-slate-200/90 dark:border-white/15 bg-slate-50/80 dark:bg-[#0b0b0e] p-3 sm:p-3.5 space-y-2.5 shadow-2xs">
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 font-inter text-[10px] sm:text-[10.5px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   <span className="h-1.5 w-1.5 rounded-full bg-crimson shrink-0" />
-                  {tx({ EN: "AN INITIATIVE OF", JP: "共同事業・提携母体" })}
-                </span>
-                <span className="font-mono text-[9.5px] sm:text-[10px] font-semibold text-slate-400 dark:text-slate-500 uppercase tracking-wider">
-                  Bilateral Alliance
+                  {tx({ EN: "AN INITIATIVE OF", JP: "運営母体" })}
                 </span>
               </div>
 
-              {/* Side-by-side entities row with guaranteed centering and no awkward wraps */}
-              <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-1.5 sm:gap-2.5 rounded-lg border border-slate-200/70 dark:border-white/10 bg-white dark:bg-black/50 px-2.5 py-2 sm:px-3 sm:py-2.5 shadow-2xs">
+              {/* Operating company */}
+              <div className="flex items-center gap-1.5 sm:gap-2.5 rounded-lg border border-slate-200/70 dark:border-white/10 bg-white dark:bg-black/50 px-2.5 py-2 sm:px-3 sm:py-2.5 shadow-2xs">
                 {/* Indobox India */}
                 <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
                   <div className="flex h-6 w-6 sm:h-7 sm:w-7 items-center justify-center rounded-md bg-white dark:bg-[#121215] p-0.5 border border-slate-200/80 dark:border-white/20 shadow-2xs shrink-0">
@@ -139,32 +136,6 @@ export function Footer() {
                     </p>
                     <p className="font-inter text-[9px] sm:text-[9.5px] text-slate-500 dark:text-slate-400 truncate">
                       Operations
-                    </p>
-                  </div>
-                </div>
-
-                {/* Sleek Bilateral Cross Connector */}
-                <div className="flex items-center justify-center shrink-0 px-0.5 sm:px-1" aria-hidden>
-                  <span className="flex h-5 w-5 sm:h-5.5 sm:w-5.5 items-center justify-center rounded-full bg-crimson/10 dark:bg-crimson/25 text-crimson dark:text-rose-300 font-mono font-bold text-[10.5px] sm:text-[11px] ring-1 ring-crimson/25 dark:ring-crimson/50 shadow-2xs">
-                    ×
-                  </span>
-                </div>
-
-                {/* Genesys Info X */}
-                <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
-                  <div className="flex h-6 w-6 sm:h-7 sm:w-7 items-center justify-center rounded-md bg-white dark:bg-[#121215] p-0.5 border border-slate-200/80 dark:border-white/20 shadow-2xs shrink-0">
-                    <img
-                      src="/logos/genesys-info-x.png"
-                      alt="Genesys Info X"
-                      className="h-full w-full object-contain shrink-0"
-                    />
-                  </div>
-                  <div className="min-w-0 leading-tight">
-                    <p className="font-inter text-[11.5px] sm:text-[12.5px] font-bold text-ink dark:text-white truncate">
-                      Genesys Info X
-                    </p>
-                    <p className="font-inter text-[9px] sm:text-[9.5px] text-slate-500 dark:text-slate-400 truncate">
-                      Facility Partner
                     </p>
                   </div>
                 </div>
@@ -187,7 +158,7 @@ export function Footer() {
               </h3>
               <span className="sm:hidden font-mono text-[9.5px] font-medium text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Cyber Gateway
+                HITEC City
               </span>
             </div>
 
@@ -199,8 +170,7 @@ export function Footer() {
                 </div>
                 <div className="font-inter text-[12px] sm:text-[13px] leading-relaxed text-slate-600 dark:text-slate-400 min-w-0">
                   <p className="font-bold text-ink dark:text-white">Hyderabad Office</p>
-                  <p>2nd Floor, Genesys Info X, Block B, Wing 1</p>
-                  <p>Cyber Gateway, Madhapur, Hyderabad</p>
+                  <p>HITEC City, Hyderabad</p>
                   <p>Telangana 500081, India</p>
                 </div>
               </div>

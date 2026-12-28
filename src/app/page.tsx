@@ -179,12 +179,12 @@ export default function HomePage() {
     {
       num: "03",
       title: {
-        EN: "Dedicated Japanese Security & Infrastructure",
+        EN: "Dedicated Japanese Infrastructure",
         JP: "日系ビジネスに最適化された高水準インフラ",
       },
       desc: {
-        EN: "Dedicated Japanese enterprise suite featuring biometric access control, 24/7 generator power backup, dual high-speed enterprise fiber feeds, and private meeting rooms for uninterrupted business continuity.",
-        JP: "日系企業専用フロアに生体認証セキュリティ、24時間無停電電源、二重化光回線、完全個室会議室を完備し、安全かつ円滑な事業運営を保証します。",
+        EN: "Dedicated Japanese enterprise suite featuring 24/7 generator power backup, dual high-speed enterprise fiber feeds, and private meeting rooms for uninterrupted business continuity.",
+        JP: "日系企業専用フロアに24時間無停電電源、二重化光回線、完全個室会議室を完備し、安全かつ円滑な事業運営を保証します。",
       },
     },
   ];

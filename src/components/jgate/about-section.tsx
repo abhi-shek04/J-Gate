@@ -86,8 +86,8 @@ const BILATERAL_SYNERGIES = [
     badge: { EN: "Single Window", JP: "窓口一本化" },
     title: { EN: "Unified Bilateral Accountability & Support", JP: "日印共同体制によるワンストップ支援" },
     desc: {
-      EN: "Co-operated by Indobox India and Genesys Info X — providing a single contract so you avoid managing multiple vendors or cross-border coordination alone.",
-      JP: "IndoboxとGenesys Info Xの共同運営により、複数業者との個別交渉を排除。契約から日常運用まで一元管理で支援します。",
+      EN: "Operated by Indobox India — providing a single contract so you avoid managing multiple vendors or cross-border coordination alone.",
+      JP: "Indoboxの運営により、複数業者との個別交渉を排除。契約から日常運用まで一元管理で支援します。",
     },
   },
 ];

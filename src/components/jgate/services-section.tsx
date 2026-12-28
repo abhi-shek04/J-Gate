@@ -72,14 +72,10 @@ const CORE_SERVICES: ServiceItem[] = [
       JP: "即日入居可能な専用オフィス・執務設備",
     },
     desc: {
-      EN: "Move immediately into fully furnished lockable private offices and dedicated desks in Hyderabad. Includes high-speed backup fiber internet, 100% UPS and generator backup, equipped meeting rooms, and 24/7 keycard security.",
-      JP: "ハイデラバード専用オフィス内に施錠個室キャビンと人間工学デスクを完備。二重冗長化の高速光回線、100%無停電電源（UPS＋自家発電）、プレゼン設備付き会議室、24時間セキュリティを完備し、すぐ業務を開始できます。",
+      EN: "Move immediately into fully furnished lockable private offices and dedicated desks in Hyderabad. Includes high-speed backup fiber internet, 100% UPS and generator backup, and equipped meeting rooms.",
+      JP: "ハイデラバード専用オフィス内に施錠個室キャビンと人間工学デスクを完備。二重冗長化の高速光回線、100%無停電電源（UPS＋自家発電）、プレゼン設備付き会議室を完備し、すぐ業務を開始できます。",
     },
     points: [
-      {
-        EN: "Furnished private lockable suites (2–50+ desks) with ergonomic workstations",
-        JP: "人間工学什器・施錠キャビネット完備の専用個室キャビン（2〜50席以上）",
-      },
       {
         EN: "High-speed internet with dual-provider backup during Japan business hours",
         JP: "日本本社との時差業務・国際ビデオ会議に対応する二重化高速光回線",
@@ -89,8 +85,8 @@ const CORE_SERVICES: ServiceItem[] = [
         JP: "瞬停も防ぐ大型無停電電源装置（UPS）と自家発電機の二重バックアップ",
       },
       {
-        EN: "24/7 keycard access, CCTV monitoring, and equipped client meeting rooms",
-        JP: "24時間入退館管理、CCTV監視、プレゼン設備完備の会議室",
+        EN: "CCTV monitoring and equipped client meeting rooms",
+        JP: "CCTV監視、プレゼン設備完備の会議室",
       },
     ],
   },
@@ -184,8 +180,8 @@ const DEPLOYMENT_STEPS = [
     step: "03",
     title: { EN: "Private Office Setup & Office Setup", JP: "専用執務室の配備・入居環境整備" },
     desc: {
-      EN: "Prepare your private office, assign 24/7 keycards, and set up high-speed internet and office furniture.",
-      JP: "執務デスクの配置、専用施錠キー、高速通信回線およびスマート入退室カードを発行します。",
+      EN: "Prepare your private office, and set up high-speed internet and office furniture.",
+      JP: "執務デスクの配置、専用施錠キーの発行と高速通信回線の設定を行います。",
     },
     duration: { EN: "Immediate", JP: "即日〜数日" },
   },

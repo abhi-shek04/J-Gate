@@ -419,11 +419,11 @@ export function PricingSection({ id, hideHero }: { id?: string; hideHero?: boole
                   },
                   {
                     icon: Banknote,
-                    title: { EN: "INR Corporate Invoicing", JP: "INR 決済対応" },
-                    badge: { EN: "Direct Settlement", JP: "インドルピー決済" },
+                    title: { EN: "INR / JPY Corporate Invoicing", JP: "INR・JPY 決済対応" },
+                    badge: { EN: "Direct Settlement", JP: "インドルピー・日本円決済" },
                     desc: {
-                      EN: "All invoices are issued in Indian Rupees (INR) with full support for corporate bank transfer and credit card settlement.",
-                      JP: "請求および決済はすべてインドルピー（INR）基準です。法人向け銀行振込および各種カード決済に対応。",
+                      EN: "All invoices are issued in Indian Rupees (INR) or Japanese Yen (JPY) with full support for corporate bank transfer and credit card settlement.",
+                      JP: "請求および決済はインドルピー（INR）または日本円（JPY）に対応しています。法人向け銀行振込および各種カード決済に対応。",
                     },
                   },
                   {

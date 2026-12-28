@@ -196,7 +196,7 @@ const jsonLd = {
       address: {
         "@type": "PostalAddress",
         streetAddress:
-          "2nd Floor, Genesys Info X, Block B, Wing 1, Cyber Gateway, Madhapur",
+          "HITEC City",
         addressLocality: "Hyderabad",
         addressRegion: "Telangana",
         postalCode: "500081",

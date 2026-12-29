@@ -196,7 +196,7 @@ export function Footer() {
         <div className="mt-8 sm:mt-12 flex flex-col items-center justify-between gap-3 border-t border-slate-200/80 dark:border-white/10 pt-6 text-center sm:flex-row sm:text-left">
           <div className="flex flex-col sm:flex-row items-center gap-1.5 sm:gap-3 text-slate-500 dark:text-slate-400 font-inter text-[11px] sm:text-[12px]">
             <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200/60 dark:border-white/10 text-[10px] font-medium text-slate-600 dark:text-slate-300">
-              🇯🇵 Tokyo ⇄ 🇮🇳 Hyderabad
+              🇮🇳 India ⇄ 🇯🇵 Japan
             </span>
             <span>
               © 2026 J-Gate · Indobox India Private Limited. {tx({ EN: "All Rights Reserved.", JP: "無断転載を禁じます。" })}
